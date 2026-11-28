@@ -40,6 +40,10 @@ this file explains *why* things are the way they are.
   formalizations, no large body of new definitions should be needed here.
 - New declarations should be limited to the problem's own objects and a few small
   `*_aux*` helpers; unusually large proof files are a signal to simplify.
+- Problem files start with `import Putnam.Common` and must not use the `module`
+  command: in this setup `module` changes import semantics so Mathlib's tactics
+  and instances are not inherited through `Putnam.Common`. The template reflects
+  this; `Putnam/Common.lean` itself keeps `module` to silence mathlib's warning.
 
 ## Toolchain
 

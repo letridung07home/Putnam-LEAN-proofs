@@ -39,6 +39,9 @@ lake build +Putnam.Y2024.A1   # compile a single problem module
 - Helper theorems: `putnam_2024_a1_aux1`, etc.
 - The Lean file must open with a comment block containing the problem statement
   and its source, so the theorem is self-documenting.
+- Start problem files with `import Putnam.Common` (as in `templates/problem.lean`).
+  Do **not** add `module` at the top of a problem file: it changes import
+  semantics so Mathlib's tactics and instances are not inherited.
 
 ## Proof style
 

@@ -1,6 +1,6 @@
 -- TEMPLATE ONLY. Not part of the build. Copy into Putnam/Y<year>/<label>.lean.
-module
-
+-- Do not add `module` at the top of problem files: it stops Mathlib's
+-- tactics and instances from being inherited through Putnam.Common.
 import Putnam.Common
 
 /-!
