@@ -40,6 +40,19 @@ lake build +Putnam.Y2024.A1   # compile a single problem module
 - The Lean file must open with a comment block containing the problem statement
   and its source, so the theorem is self-documenting.
 
+## Proof style
+
+- Prefer existing mathlib lemmas and tactics. Before writing a local lemma, try
+  `#check`, `#find`, `exact?`, `apply?`, or library search, and try standard tactics
+  (`nlinarith`, `linarith`, `ring_nf`, `norm_num`, `positivity`, `omega`,
+  `field_simp`, `gcongr`, `aesop`) first.
+- Putnam problems are undergraduate-level and mathlib covers nearly all the
+  needed background. New definitions should be limited to the problem's own
+  objects, plus a few small helpers named `putnam_<year>_<label>_aux*`.
+- If a proof file grows unusually large, stop and look for a simpler argument
+  or a missing mathlib lemma instead of accumulating boilerplate. The exploratory
+  mess belongs in `notes/`, not in `Putnam/`.
+
 ## Problem statements
 
 Use the statement the user supplies; only go online if none was supplied.

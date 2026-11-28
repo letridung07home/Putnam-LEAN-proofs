@@ -31,6 +31,16 @@ this file explains *why* things are the way they are.
 - Older years can have different problem counts; use the labels that actually
   existed rather than forcing them into A1–B6.
 
+## Proof style
+
+- Prefer existing mathlib lemmas and tactics over local re-derivations; search
+  mathlib (`#check`, `#find`, `exact?`, `apply?`, library search) before writing a
+  helper lemma. Reason: Putnam problems are undergraduate-level and mathlib
+  covers nearly all the required background. Unlike research-level RH/FLT
+  formalizations, no large body of new definitions should be needed here.
+- New declarations should be limited to the problem's own objects and a few small
+  `*_aux*` helpers; unusually large proof files are a signal to simplify.
+
 ## Toolchain
 
 - Lean pinned to `v4.36.0` in `lean-toolchain`; mathlib pinned to rev
