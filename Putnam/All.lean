@@ -1,4 +1,5 @@
 import Putnam.Common
+import Putnam.Y1985.A1
 
 /-!
 Aggregate import for the whole collection. `lake build` compiles this target,
