@@ -1,0 +1,14 @@
+# Lake / Lean build artifacts
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+
+# Local scratch work — never committed
+drafts/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,11 @@
+import Putnam.Common
+
+/-!
+Aggregate import for the whole collection. `lake build` compiles this target,
+so every finished proof must be imported here.
+
+As proofs are completed, add lines like:
+
+    import Putnam.Y2024.A1
+    import Putnam.Y2024.B1
+-/

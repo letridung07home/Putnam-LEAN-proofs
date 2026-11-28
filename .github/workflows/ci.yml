@@ -1,0 +1,30 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+
+      - name: Check every proof module is imported
+        shell: bash
+        run: |
+          set -eu
+          missing=0
+          while IFS= read -r file; do
+            module=${file%.lean}
+            module=${module//\//.}
+            case "$module" in
+              Putnam.Common | Putnam.All) continue ;;
+            esac
+            if ! grep -Fxq "import $module" Putnam/All.lean; then
+              echo "::error file=$file::Module $module is not imported by Putnam/All.lean"
+              missing=1
+            fi
+          done < <(find Putnam -type f -name '*.lean' | sort)
+          exit "$missing"
