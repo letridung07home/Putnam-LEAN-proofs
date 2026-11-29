@@ -81,6 +81,9 @@ Use the statement the user supplies; only go online if none was supplied.
    formalization choices and proof plan **before** writing the proof.
 4. Experiment in `drafts/` (not committed). Log every significant attempt in
    the note: what was tried, which tools/commands were used, what failed, and why.
+   The note must stand on its own: copy important commands and snippets inline
+   into "Scripts / snippets" rather than pointing to paths under `drafts/`,
+   which are local-only and will not exist for other readers.
 5. When a proof compiles, move the final code into `Putnam/Y<year>/<label>.lean`.
 6. Add `import Putnam.Y<year>.<label>` to `Putnam/All.lean`.
 7. Verify with `lake build` and `#print axioms putnam_<year>_<label>`; record
@@ -99,3 +102,6 @@ Use the statement the user supplies; only go online if none was supplied.
 - Every problem must have both a statement file and a note file.
 - Keep the note honest and chronological; it is the record of the work, including
   failed approaches and tool usage.
+- Notes must be self-contained: never rely on paths under `drafts/` (which are
+  gitignored and local-only). Put useful code, commands, and probe snippets
+  directly in the note.

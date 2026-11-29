@@ -18,7 +18,11 @@ this file explains *why* things are the way they are.
   attempts, dead ends, verification.
 - `templates/` holds copy-paste skeletons; kept outside `Putnam/` so they are not
   compiled (they contain placeholder names and `sorry`).
-- `drafts/` is local scratch space, gitignored and never committed.
+- `drafts/` is local scratch space, gitignored and never committed. Notes must
+  therefore be self-contained: useful commands and snippets are copied inline
+  into the note's "Scripts / snippets" section rather than referenced by draft
+  file path. This was added after the first problem's note referenced local draft
+  files that would not exist for other readers.
 - `README.md` is the overview and progress summary; `PROGRESS.md` is the detailed
   per-problem matrix.
 - No `scripts/` directory: it was considered and dropped as unnecessary automation.

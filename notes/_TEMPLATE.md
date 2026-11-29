@@ -33,7 +33,10 @@
 
 ## Scripts / snippets
 
-- Useful Lean fragments, `#check` / `#eval` calls, searches, etc.
+Copy the useful commands and snippets here as code blocks — e.g. `#check` /
+`#eval` probes, `#print axioms`, build commands. Do **not** point to paths under
+`drafts/`: those files are gitignored and local-only, so they will not exist for
+other readers. This note must stand on its own.
 
 ## Dead ends
 
@@ -41,5 +44,6 @@
 
 ## Verification
 
-- `lake build Putnam.All`
+- `lake build` — whole collection
+- `lake build +Putnam.Y<year>.<label>` — single problem
 - `#print axioms putnam_<year>_<label>`
