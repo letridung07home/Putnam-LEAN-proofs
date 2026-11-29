@@ -14,7 +14,6 @@ Statement:
   $\frac{A(R)+A(S)}{A(T)}$, where $T$ ranges over all triangles and
   $R,S$ over all rectangles as above.
 
-Source: Provided by user
 
 The maximum is $2/3$ and it is attained: take the height of $R$ to be one
 third of the altitude of $T$ and the height of $S$ to be half the altitude

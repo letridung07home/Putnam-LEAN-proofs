@@ -9,7 +9,6 @@ import Putnam.Common
 Statement:
   <paste the exact problem statement from statements/Y<year>/<label>.md>
 
-Source: <URL of the statement>
 -/
 
 namespace Putnam.Y<year>.<label>

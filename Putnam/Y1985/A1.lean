@@ -13,7 +13,6 @@ Statement:
   Express your answer in the form $2^a 3^b 5^c 7^d$, where $a,b,c,d$
   are nonnegative integers.
 
-Source: Provided by user
 
 The answer is $2^{10} 3^{10}$ (i.e. $a = 10$, $b = 10$, $c = d = 0$).
 The universe $\{1,\dots,10\}$ is modelled by `Fin 10` and the index set
