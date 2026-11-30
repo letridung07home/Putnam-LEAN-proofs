@@ -14,6 +14,7 @@ import Putnam.Y1985.B6
 import Putnam.Y1986.A1
 import Putnam.Y1986.A2
 import Putnam.Y1986.A3
+import Putnam.Y1986.A4
 
 /-!
 Aggregate import for the whole collection. `lake build` compiles this target,
