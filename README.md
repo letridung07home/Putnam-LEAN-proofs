@@ -42,6 +42,6 @@ only when it compiles without `sorry`/`admit` and is imported by
 
 | Proved | In progress | Blocked | Not started |
 | ---: | ---: | ---: | ---: |
-| 19 | 0 | 0 | 473 |
+| 20 | 0 | 0 | 472 |
 
 See `AGENTS.md` before contributing.
