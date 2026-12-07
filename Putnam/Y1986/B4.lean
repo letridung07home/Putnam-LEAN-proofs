@@ -170,7 +170,9 @@ lemma putnam_1986_b4_aux3 (r : ℝ) (hr : 1 ≤ r) : G r ≤ 4 / Real.sqrt r := 
   have hbound : |r - s| ≤ (2 * Real.sqrt r + 1 / 4) / r := by
     rw [← hprod] at hkey
     rw [le_div_iff₀ hrpos]
-    nlinarith [abs_nonneg (r - s), hkey]
+    have hmul : |r - s| * r ≤ |r - s| * (r + s) :=
+      mul_le_mul_of_nonneg_left (by linarith) (abs_nonneg (r - s))
+    exact hmul.trans hkey
   calc G r ≤ |r - s| := by rw [hs]; exact hG
     _ ≤ (2 * Real.sqrt r + 1 / 4) / r := hbound
     _ ≤ 4 / Real.sqrt r := putnam_1986_b4_aux1 r hr
